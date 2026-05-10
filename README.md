@@ -18,12 +18,15 @@ Repositori ini berisi *source code* untuk ujian tengah semester (UTS) mata kulia
 ---
 
 ## 🛠️ Tech Stack & Tools
-Proyek ini dibangun tanpa *framework* backend (PHP Native) namun menggunakan beberapa pustaka frontend modern untuk antarmuka:
-- **Backend:** PHP Native (Versi 8.x direkomendasikan)
-- **CSS Framework:** Tailwind CSS v4 (via CDN)
-- **Frontend Logic:** Alpine.js (via CDN)
-- **Pop-up Alerts:** SweetAlert2 (via CDN)
-- **Icons:** FontAwesome 6
+Aplikasi ini dibangun menggunakan kombinasi teknologi berikut:
+
+<div align="left">
+  <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/alpinejs-%238BC0D0.svg?style=for-the-badge&logo=alpine.js&logoColor=white" alt="Alpine.js" />
+  <img src="https://img.shields.io/badge/SweetAlert2-%23FFB86C.svg?style=for-the-badge&logo=javascript&logoColor=white" alt="SweetAlert2" />
+  <img src="https://img.shields.io/badge/FontAwesome-%23339AF0.svg?style=for-the-badge&logo=fontawesome&logoColor=white" alt="FontAwesome" />
+</div>
 
 ---
 
